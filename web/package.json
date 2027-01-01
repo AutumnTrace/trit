@@ -17,13 +17,13 @@
     "capture": "node scripts/capture.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^24.19.2",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
     "@types/pngjs": "^6.0.5",
     "gifenc": "^1.0.3",
     "pngjs": "^7.0.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   },
   "engines": {
     "node": ">=24"
